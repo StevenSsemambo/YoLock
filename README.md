@@ -5,12 +5,20 @@ Remote lock for laptops sold on credit. Backend is Supabase; the Windows agent, 
 ## Roadmap
 
 - [x] Phase 1: Supabase backend (this folder)
-- [ ] Phase 2: Seller dashboard (React PWA)
+- [x] Phase 2: Seller dashboard (React PWA, in `dashboard/`, runs in demo mode without Supabase)
 - [ ] Phase 3: Windows service agent (.NET 8)
 - [ ] Phase 4: Lock screen app (WPF)
 - [ ] Phase 5: Hardening
 - [ ] Phase 6: Installer and pilot
 - [ ] Phase 7: Business layer
+
+## Still to do before anything is live
+
+- [ ] Run `supabase/migrations/20261207000000_init.sql` in a new Supabase project
+- [ ] Deploy the three Edge Functions with `--no-verify-jwt` and pass `tests/smoke_test.sql`
+- [ ] Put the Supabase URL and anon key in `dashboard/.env`
+- [ ] Deploy `dashboard/` to Netlify
+- [ ] Restrict seller sign-ups before going public
 
 ---
 
