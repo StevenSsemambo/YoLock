@@ -1,0 +1,14 @@
+# secrets and local config
+.env
+.env.*
+*.pem
+*.pfx
+supabase/.temp/
+supabase/.branches/
+
+# build output (agent / dashboard, later phases)
+node_modules/
+dist/
+bin/
+obj/
+.vs/
